@@ -26,6 +26,7 @@ A checkout next to this repo is used when it is there. Otherwise the git URL on 
 - `omarchy-dtp-tray-auto-hide`, the system tray with its chevron hidden until the pointer is over the right side of the bar. Plugin id `io.github.dtpietrzak.tray-auto-hide`.
 - `omarchy-dtp-tray-the-stocks`, moves the agents, Bluetooth, Wi-Fi, sound and display buttons into the tray drawer. Edits `shell.json`; run after tray-auto-hide.
 - `omarchy-dtp-glass-popups`, the bar flyouts follow the bar's glassy, opaque or clear look, with blur. Pairs with the theme.
+- `omarchy-dtp-password-screen`, the lock screen with a big clock and date, a frosted password field that glows while focused, dots that animate as you type, a Caps Lock warning, and the battery along the bottom. Plugin id `io.github.dtpietrzak.password-screen`. It replaces Omarchy's lock screen; unlocking is still Omarchy's own code.
 - `omarchy-dtp-theme`, the shared look as an Omarchy theme (Tokyo Night plus shell overrides). Switches the machine to the `dtp` theme.
 - `omarchy-dtp-start-menu`, opens Super+Space and Super+Alt+Space in the corner beside the menu button. It runs after the app list.
 - `omarchy-dtp-floating-titlebar-limits`, keeps a floating title bar on the screen.
